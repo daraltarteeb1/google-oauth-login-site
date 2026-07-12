@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - My App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">🔐 My App</div>
+        <div class="nav-user" id="userSection">
+            <img id="userAvatar" src="" alt="User" class="avatar" style="display:none;">
+            <span id="userName">Loading...</span>
+            <button id="logoutBtn" class="btn btn-small btn-secondary" onclick="logout()" style="display:none;">Sign Out</button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="dashboard-card">
+            <h1 id="welcomeTitle">Welcome!</h1>
+            <p id="welcomeMessage" class="subtitle">You are successfully signed in.</p>
+            
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>🎯 Getting Started</h3>
+                    <p>Explore your dashboard and discover all the features available to you.</p>
+                </div>
+                <div class="info-box">
+                    <h3>📊 Your Activity</h3>
+                    <p>Track your progress and see how you're doing over time.</p>
+                </div>
+                <div class="info-box">
+                    <h3>⚙️ Settings</h3>
+                    <p>Customize your experience and manage your account preferences.</p>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-primary" onclick="alert('Feature coming soon!')">Explore Features</button>
+                <button class="btn btn-secondary" onclick="alert('Feature coming soon!')">View Profile</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="auth.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', checkAuth);
+    </script>
+</body>
+</html>
